@@ -26,6 +26,7 @@ The Car Rental Management System is a Java desktop application that helps a car 
 | Kevin John Halasan | _e.g. Developer_ |
 | Jon Marl Kane Sartiga | _e.g. UI Designer_ |
 | Shougo Gabriel Aray | _e.g. Database Developer / Tester_ |
+| Christian Kobe Bayana | _e.g Assistant / Tester |
 
 ## Technologies Used
 
